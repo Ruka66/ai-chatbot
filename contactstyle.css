@@ -1,0 +1,364 @@
+*{
+	font-family: 'Times New Roman', Times, serif;
+}
+
+.navbar {
+	background-color: black;  
+}
+
+.nav-link {
+	color: white;
+	font-weight: 600;
+	margin: 10px;
+}
+
+.nav-link:hover {
+	color: red;
+}
+
+.navbar h2 span {
+color: red;
+}
+
+.navbar h2 {
+	color: white;
+	}
+
+.navbar-toggler {
+	background-color: white;
+	border: none;
+	border-radius: 10px;
+
+}
+
+
+.login-button {
+    background-color: white;
+    color: black;
+    border-radius: 50px;
+    font-size: 14px;
+    padding: 8px 20px;
+    text-decoration: none;
+    font-weight: 600;
+    
+}
+
+.login-button:hover {
+    background-color: red;
+    
+}
+
+/*----------------------
+section card one
+-----------------------*/
+
+.card-one .card {
+	border-radius: 0;
+}
+
+/*----------------------
+card two
+-----------------------*/
+
+.contact-pic {
+	width: 600px;
+	height: 600px;
+	margin: 0 auto 30px;
+	overflow: hidden;
+}
+
+.contact-pic img {
+	max-width: 100%;
+}
+
+.section-card .card {
+	border: none;
+	margin: 20px;
+	padding-top: 50px;
+	padding-bottom: 0px;
+	text-align: center;
+}
+
+.section-card p {
+	text-align: justify;
+}
+
+.section-card h5 {
+	text-align: left;
+	font-family: 'Times New Roman', Times, serif;
+}
+
+
+/*----------------------
+section card one
+-----------------------*/
+
+.section-card .card h1 {
+	font-family: 'Times New Roman', Times, serif;
+}
+
+/*-------------------------
+contact card
+--------------------------*/
+
+.section-title h2 span {
+    color: red;
+}
+
+.contact {
+	padding-top: 113px;
+	padding-bottom: 63px;
+}
+
+.ib-icon {
+    text-align: center;
+    padding-bottom: 10px;
+    
+}
+
+.icon-box-item .ib-icon {
+	width: 100px;
+	height: 100px;
+	border-radius: 50%;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	background: #ededed;
+	margin: 0 auto 25px;
+	
+}
+
+.icon-box-item {
+	text-align: center;
+	margin-bottom: 40px;
+}
+
+.row h5 {
+    text-align: center;
+    font-family: 'Times New Roman', Times, serif;
+}
+
+/*-------------------------------------------------
+h1
+-------------------------------------------------*/
+
+.h1 {
+	font-family: 'Times New Roman', Times, serif;
+	text-align: center;
+	padding-bottom: 30px;
+}
+
+
+/*----------------------------
+Contact form
+----------------------------*/
+
+.contact-form {
+
+	padding-bottom: 60px;
+	
+input[type=text], select, textarea {
+	width: 100%; 
+	padding: 12px; 
+	border: 1px solid #ccc;
+	border-radius: 4px; 
+	box-sizing: border-box; 
+	margin-top: 6px; 
+	margin-bottom: 16px; 
+	resize: vertical 
+  }
+
+  input[type=email], select, textarea {
+	width: 100%; 
+	padding: 12px; 
+	border: 1px solid #ccc;
+	border-radius: 4px; 
+	box-sizing: border-box; 
+	margin-top: 6px; 
+	margin-bottom: 16px; 
+	resize: vertical 
+  }
+  
+  
+  input[type=submit] {
+	background-color: #000000;
+	color: white;
+	padding: 12px 20px;
+	border: none;
+	border-radius: 4px;
+	cursor: pointer;
+  }
+  
+  
+  input[type=submit]:hover {
+	background-color: red;
+  }
+  
+  
+  .container {
+	border-radius: 5px;
+	background-color: #ffffff;
+	padding: 20px;
+	
+  }
+}
+
+
+/*---------------------------
+footer
+----------------------------*/
+	
+
+.footer-section {
+	padding-top: 40px;
+	padding-bottom: 23px;
+    background-color: black;
+}
+
+.row {
+    margin-top: 0;
+    margin-bottom: 0px;
+    margin-left: 30px;
+    margin-right: 30px;
+}
+
+	
+
+.footer-newsletter {
+	padding-top: 10px;
+	padding-bottom: 40px;
+	background: #000000;
+	color: #fff;
+	font-size: 14px;
+}
+
+
+.footer-newsletter h2 {
+padding-top: 30px;
+text-align: left;
+
+}
+
+.footer-newsletter h6 {
+	text-align: left;
+	
+}
+
+.footer-newsletter form {
+	margin-top: 30px;
+	background: #fff;
+	padding: 6px 10px;
+	position: relative;
+	border-radius: 50px
+}
+
+.footer-newsletter form input[type="email"]{
+	border: 0;
+	padding: 8px;
+	width: calc(100% - 140px)
+}
+
+.footer-newsletter form input[type="submit"]{
+	position: absolute;
+	top: 0;
+	right: 0;
+	bottom: 0;
+	border: 0;
+	background: none;
+	font-size: 16px;
+	padding: 0 30px;
+	margin: 3px;
+	background: #ff0000;
+	color: #ffffff;
+	transition: 0.3s;
+	border-radius: 50px
+}
+
+.footer-newsletter form input[type="submit"]:hover{
+	background: #000000
+}
+
+
+.footer-widget {
+	margin-bottom: 50px;
+}
+
+.footer-widget h4 {
+	color: #fff;
+	margin-bottom: 30px;
+    
+}
+
+.footer-widget .fw-info-box img {
+	float: left;
+	margin-right: 12px;
+	padding-top: 7px;
+}
+
+.footer-widget .fw-info-box p {
+	color: #b5babc;
+	line-height: 1.8;
+	margin-bottom: 0;
+}
+
+.footer-section p {
+	text-align: left;
+}
+
+.footer-section .row h3 {
+	text-align: left;
+	font-family: 'Times New Roman', Times, serif;
+	padding-bottom: 30px;
+	color: white;
+	
+	
+}
+
+.footer-widget .fw-info-box .fw-info-text {
+	max-width: 145px;
+	overflow: hidden;
+    text-align: center;
+}
+
+.footer-widget .social-links a {
+	display: inline-block;
+	padding: 9px 5px;
+	color: #d1d1d1;
+	margin-right: 18px;
+}
+
+.social-links {
+	text-align: left;
+}
+
+
+
+.fa:hover {
+	color: red;
+}
+
+.footer-menu {
+	list-style: none;
+	text-align: left;
+	padding-top: 30px;
+	
+}
+
+.footer-menu li {
+	display: inline-block;
+	
+}
+
+.footer-menu li a {
+	color: #fff;
+	font-size: 14px;
+	font-weight: 600;
+	padding: 5px;
+	text-decoration: none;
+	padding-right: 8px;
+	padding-left: 0px;
+}
+
+.footer-menu li a:hover {
+	color: red;
+}
